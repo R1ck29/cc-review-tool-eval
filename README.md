@@ -1,5 +1,12 @@
 # Claude Code コスト/品質ツール評価
 
+> [!IMPORTANT]
+> **このリポジトリは移転しました（2026-11-28）。** 公開できる課題・フィクスチャ・採点定義は
+> [`R1ck29/agent-harness-eval`](https://github.com/R1ck29/agent-harness-eval) の
+> [`suites/code-review-graph/`](https://github.com/R1ck29/agent-harness-eval/tree/main/suites/code-review-graph)
+> に移植済みです（[PR #14](https://github.com/R1ck29/agent-harness-eval/pull/14)）。
+> 今後の再測定と更新はそちらで行います。このリポジトリは過去の測定記録として読み取り専用で残します（削除はしません）。
+
 予算上限があり、社外へのコード持ち出しが禁止された環境で、
 `tirth8205/code-review-graph` と `ix-infrastructure/Ix`、および代替候補を実測比較した。
 
